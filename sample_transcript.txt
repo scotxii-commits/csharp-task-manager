@@ -1,0 +1,13 @@
+$ dotnet run -- add "Clean sample spreadsheet"
+Added #1: Clean sample spreadsheet
+$ dotnet run -- add "Write README"
+Added #2: Write README
+$ dotnet run -- complete 1
+Completed #1: Clean sample spreadsheet
+$ dotnet run -- list
+[x] #1 Clean sample spreadsheet
+[ ] #2 Write README
+$ dotnet run -- summary
+Total: 2
+Done: 1
+Open: 1
